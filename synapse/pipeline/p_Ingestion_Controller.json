@@ -97,7 +97,7 @@
 							"type": "Expression"
 						},
 						"year_filter": {
-							"value": "@pipeline().parameters.year_filter",
+							"value": "@formatDateTime(utcNow(),'yyyy')",
 							"type": "Expression"
 						},
 						"processing_container": {

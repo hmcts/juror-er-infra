@@ -20,7 +20,7 @@
 				"spark.dynamicAllocation.enabled": "false",
 				"spark.dynamicAllocation.minExecutors": "2",
 				"spark.dynamicAllocation.maxExecutors": "2",
-				"spark.autotune.trackingId": "db9b4b1b-5a27-43db-a8e3-bccf7fe76846"
+				"spark.autotune.trackingId": "398d2438-c8fd-4c79-b22f-0ab536034120"
 			}
 		},
 		"metadata": {
@@ -106,7 +106,7 @@
 					"NONLOCALITY_REGEX = (r\"(^| )(UNIVERSITY|COLLEGE|SCHOOL|HOSPITAL|BARRACKS|RESIDENCE|PRISON|ACADEMY|CAMPUS)( |$)|\"\n",
 					"                     r\"^(FLAT|APARTMENT|APT|UNIT|BLOCK|ROOM|FLOOR|SUITE|PLOT) |[0-9]\")\n",
 					"REBUILD_LOOKUP = False\n",
-					"DRY_RUN = True            # True = report only, nothing is written. Set False to write.\n",
+					"DRY_RUN = False           # True = report only, nothing is written. Set False to write.\n",
 					"# -----------------------------------------------------------------------\n",
 					"\n",
 					"AFFIX_REGEX = (r\"^(CITY OF|LONDON BOROUGH OF|ROYAL BOROUGH OF|COUNTY OF|GREATER|THE)\\s+\"\n",

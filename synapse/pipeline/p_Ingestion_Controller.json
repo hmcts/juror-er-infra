@@ -125,7 +125,7 @@
 				"type": "Copy",
 				"dependsOn": [
 					{
-						"activity": "Execute ETL",
+						"activity": "Archive voters_temp",
 						"dependencyConditions": [
 							"Succeeded"
 						]
@@ -671,6 +671,39 @@
 						{
 							"type": "Query",
 							"text": "CALL juror_eric.merge_staging_into_voters_temp();"
+						}
+					],
+					"scriptBlockExecutionTimeout": "02:00:00"
+				}
+			},
+			{
+				"name": "Archive voters_temp",
+				"type": "Script",
+				"dependsOn": [
+					{
+						"activity": "Execute ETL",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"linkedServiceName": {
+					"referenceName": "AzurePostgreSqlEricSchema",
+					"type": "LinkedServiceReference"
+				},
+				"typeProperties": {
+					"scripts": [
+						{
+							"type": "Query",
+							"text": "CALL juror_eric.archive_voters_temp_if_due();"
 						}
 					],
 					"scriptBlockExecutionTimeout": "02:00:00"

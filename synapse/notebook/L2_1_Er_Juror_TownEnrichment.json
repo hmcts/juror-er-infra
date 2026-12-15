@@ -20,7 +20,7 @@
 				"spark.dynamicAllocation.enabled": "false",
 				"spark.dynamicAllocation.minExecutors": "2",
 				"spark.dynamicAllocation.maxExecutors": "2",
-				"spark.autotune.trackingId": "8f76324b-f4bb-4e10-8015-b0a1b2c19328"
+				"spark.autotune.trackingId": "45959f01-90ff-4325-8eda-91e77b7ea7dd"
 			}
 		},
 		"metadata": {
@@ -172,7 +172,7 @@
 					"    \"ANTRIM\", \"ARMAGH\", \"DOWN\", \"FERMANAGH\", \"LONDONDERRY\", \"TYRONE\",\n",
 					"]\n",
 					"REBUILD_LOOKUP = False\n",
-					"DRY_RUN = True             # True = report only, nothing is written. Set False to write.\n",
+					"DRY_RUN = False             # True = report only, nothing is written. Set False to write.\n",
 					"# -----------------------------------------------------------------------\n",
 					"\n",
 					"AFFIX_REGEX = (r\"^(CITY OF|LONDON BOROUGH OF|ROYAL BOROUGH OF|COUNTY OF|GREATER|THE)\\s+\"\n",

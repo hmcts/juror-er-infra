@@ -20,7 +20,7 @@
 				"spark.dynamicAllocation.enabled": "false",
 				"spark.dynamicAllocation.minExecutors": "2",
 				"spark.dynamicAllocation.maxExecutors": "2",
-				"spark.autotune.trackingId": "ed7ab1c5-bdd4-44b4-8ca7-f318802ae183"
+				"spark.autotune.trackingId": "42d1c66a-1990-4c85-810b-8933a3278afb"
 			}
 		},
 		"metadata": {
@@ -354,7 +354,7 @@
 					"\n",
 					"    # rule 7: the town is being placed in address4 by rules 1 / 3 and address3 is a county -> county goes behind the town\n",
 					"    county3 = e3 & F.regexp_replace(n(\"address3\"), r\"^(COUNTY|CO) \", \"\").isin(*COUNTY_NORM) & (F.coalesce(src, F.lit(\"\")) != \"address3\")\n",
-					"    a5_free = ~e5 | (F.coalesce(src, F.lit(\"\")) == \"address5\")\n",
+					"    a5_free = ~e5\n",
 					"    town_written = ~r4 & ~push & (src.isNotNull() | (~is_found & ~is_fuzzy & real_town))\n",
 					"    county_move = (county3 & a5_free & town_written) if MOVE_COUNTY_AFTER_TOWN else F.lit(False)\n",
 					"\n",

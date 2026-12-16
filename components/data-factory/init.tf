@@ -15,12 +15,14 @@ terraform {
 provider "azurerm" {
   features {}
   subscription_id = var.subscription_id
+  use_oidc        = true
 }
 
 provider "azurerm" {
-  alias = "hub"
+  alias           = "hub"
   features {}
   subscription_id = var.hub_subscription_id
+  use_oidc        = true
 }
 
 resource "azurerm_resource_group" "adf_juror_rg" {

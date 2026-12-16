@@ -1,5 +1,5 @@
 terraform {
-  required_version = ">= 1.10.4"
+  required_version = ">= 1.11.1"
 
   backend "azurerm" {
   }
@@ -7,7 +7,7 @@ terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
-      version = "4.14.0"
+      version = "4.18.0"
     }
   }
 }
@@ -19,7 +19,7 @@ provider "azurerm" {
 }
 
 provider "azurerm" {
-  alias           = "hub"
+  alias = "hub"
   features {}
   subscription_id = var.hub_subscription_id
   use_oidc        = true

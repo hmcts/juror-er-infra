@@ -7,7 +7,7 @@ resource "azurerm_key_vault" "baubais_kv" {
   sku_name                 = "standard"
   tenant_id                = data.azurerm_client_config.current.tenant_id
   purge_protection_enabled = true
-  tags = module.tags.common_tags
+  tags                     = module.tags.common_tags
 }
 
 resource "azurerm_key_vault_access_policy" "current_principal" {

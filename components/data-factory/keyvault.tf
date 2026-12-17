@@ -6,7 +6,7 @@ resource "azurerm_key_vault" "baubais_kv" {
   location                 = var.location
   sku_name                 = "standard"
   tenant_id                = data.azurerm_client_config.current.tenant_id
-  purge_protection_enabled = false
+  purge_protection_enabled = true
   tags = module.tags.common_tags
 }
 

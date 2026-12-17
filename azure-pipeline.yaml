@@ -42,12 +42,12 @@ parameters:
       - deployment: "staging"
         environment: "stg"
         component: "data-factory"
-        service_connection: "DTS-SHAREDSERVICES-STG-WIF"
+        service_connection: "DTS-SHAREDSERVICES-STG"
         dependsOn: 'Precheck'
       - deployment: "production"
         environment: "prod"
         component: "data-factory"
-        service_connection: "DTS-SHAREDSERVICES-PROD-WIF"
+        service_connection: "DTS-SHAREDSERVICES-PROD"
         dependsOn: 'staging'
 
 stages:
@@ -62,7 +62,7 @@ stages:
             parameters:
               keyvaultName: "infra-vault-nonprod"
               keyvaultSecret: "azure-devops-sp-token"
-              serviceConnection: "DCD-CFT-Sandbox-WIF"
+              serviceConnection: "azurerm-sandbox"
               overrideAction: ${{ parameters.overrideAction }}
           - task: PythonScript@0
             displayName: 'Notebook Validation'
